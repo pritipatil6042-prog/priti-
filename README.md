@@ -1,4 +1,4 @@
 # priti-
 this is my first git repository.
 <br>
-author pritipatil
+author priti (patil)
